@@ -2,7 +2,7 @@
 
 Static information website for an independent TikTok Sandbox integration. No backend, account data or OAuth credentials are included. The main production repository remains private.
 
-## Preview and publication
-The Terms and Privacy pages are explicitly drafts pending owner review of contact, retention, deletion and actual access controls. Do not submit them to TikTok as finalized policies until reviewed. To preview locally, open index.html in a browser or serve this directory with a local HTTP server. After policy review, enable GitHub Pages in Settings > Pages > Deploy from a branch > main > / (root). Verify all three page URLs before entering them in TikTok Developer Portal.
+## Policy and deployment
+Terms and Privacy were approved by the operator on December 6, 2026. These are the adopted policies for the planned Sandbox integration, not proof of legal review, TikTok approval or implemented deletion controls. Persistent TikTok collection remains gated on verification of access, retention and deletion. See the private integration runbook for implementation obligations.
 
-The OAuth callback is a separate, not-yet-deployed service. No TikTok API connection is claimed.
+GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root). Verify live pages after each deployment. The OAuth callback is separate; no TikTok API connection is claimed.
